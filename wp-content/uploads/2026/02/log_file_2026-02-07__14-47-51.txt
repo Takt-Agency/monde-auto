@@ -1,0 +1,143 @@
+
+---Downloaded files---
+The import files for: Kars Demo were successfully downloaded!
+Initial max execution time = 1200
+Files info:
+Site URL = http://localhost:10004
+Data file = C:\Users\oula selmi\Local Sites\le-monde-de-lauto\app\public/wp-content/themes/kars/inc/demo-data/kars-demo.xml
+Widget file = C:\Users\oula selmi\Local Sites\le-monde-de-lauto\app\public/wp-content/themes/kars/inc/demo-data/kars-widgets-demo.json
+Customizer file = not defined!
+Redux files:
+kars_opt -> C:\Users\oula selmi\Local Sites\le-monde-de-lauto\app\public/wp-content/themes/kars/inc/demo-data/redux_options_demo.json 
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+[ERROR] Failed to import "video_bg_2" (Media)
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+[ERROR] Failed to import "single-inventory-gal-2" (Media)
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+[ERROR] Failed to import "featured-2-4" (Media)
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
