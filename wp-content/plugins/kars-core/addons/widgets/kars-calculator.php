@@ -43,7 +43,7 @@ class Kars_Loan_Calculator extends Widget_Base {
 		kars_general_fields( $this, 'i_label', 'Interest Label', 'TEXTAREA2', 'Interest Rate' );
 		kars_general_fields( $this, 't_label', 'Terms Label', 'TEXTAREA2', 'Terms' );
 		kars_general_fields( $this, 'd_label', 'Down Label', 'TEXTAREA2', 'Down payment' );
-		kars_general_fields( $this, 'dp_label', 'Down payment Label', 'TEXTAREA2', 'Down payment amount' );
+		kars_general_fields( $this, 'dp_label', 'Down payment Label', 'TEXTAREA2', 'Down payment amountttt' );
 		kars_general_fields( $this, 'am_label', 'Financed Label', 'TEXTAREA2', 'Amount financed' );
 		kars_general_fields( $this, 'm_label', 'Monthly Label', 'TEXTAREA2', 'Monthly Payment' );
 		kars_general_fields( $this, 'btn_label', 'Button Label', 'TEXTAREA2', 'Calculate' );
